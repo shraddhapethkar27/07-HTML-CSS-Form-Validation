@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+        }
+
+        form{
+            width: 400px;
+            margin: 30px auto;
+            background-color: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0px 0px 8px gray;
+        }
+
+        h2{
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        label{
+            font-weight: bold;
+        }
+
+        input[type="text"],
+        input[type="number"],
+        input[type="email"],
+        input[type="tel"],
+        input[type="date"],
+        input[type="file"]{
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            margin-bottom: 15px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+
+        hr{
+            margin: 15px 0;
+        }
+
+        button{
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            color: white;
+            cursor: pointer;
+        }
+
+        .submit-btn{
+            background-color: green;
+        }
+
+        .reset-btn{
+            background-color: red;
+            margin-left: 10px;
+        }
+
+        button:hover{
+            opacity: 0.8;
+        }
+    </style>
+</head>
+<body>
+
+<form>
+    <h2>Student Registration Form</h2>
+
+    <label for="first-name">First Name:</label><br>
+    <input type="text" id="first-name" name="first-name" required>
+
+    <label for="last-name">Last Name:</label><br>
+    <input type="text" id="last-name" name="last-name" required>
+
+    <label for="age">Age:</label><br>
+    <input type="number" id="age" name="age" min="18" max="60" required>
+
+    <label for="email">Email:</label><br>
+    <input type="email" id="email" name="email" required>
+
+    <label for="phone">Phone Number:</label><br>
+    <input type="tel"
+           id="phone"
+           name="phone"
+           pattern="[0-9]{10}"
+           maxlength="10"
+           placeholder="Enter 10-digit mobile number"
+           required>
+
+    <hr>
+
+    <label>Marksheet:</label><br>
+
+    <input type="checkbox" id="tenth">
+    <label for="tenth">10th Marksheet</label><br>
+
+    <input type="checkbox" id="twelfth">
+    <label for="twelfth">12th Marksheet</label><br>
+
+    <input type="checkbox" id="diploma">
+    <label for="diploma">Diploma</label>
+
+    <hr>
+
+    <label>Gender:</label><br>
+
+    <input type="radio" id="male" name="gender" required>
+    <label for="male">Male</label><br>
+
+    <input type="radio" id="female" name="gender">
+    <label for="female">Female</label><br>
+
+    <input type="radio" id="other" name="gender">
+    <label for="other">Other</label>
+
+    <hr>
+
+    <label for="birth-date">Birth Date:</label><br>
+    <input type="date" id="birth-date" name="birth-date" required>
+
+    <label for="file">Upload File:</label><br>
+    <input type="file" id="file" name="file">
+
+    <button type="submit" class="submit-btn">Submit</button>
+    <button type="reset" class="reset-btn">Reset</button>
+
+</form>
+
+</body>
+</html>
